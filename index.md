@@ -7,44 +7,36 @@ title: Erik Olsen
 
 
 
-Dr. Erik Olsen leads the <a href="https://www.hi.no/en/hi/forskning/research-groups-1/marine-research-in-developing-countries">Sustainable Development Research Group</a> at the <a href="http://www.imr.no/">Institute of Marine Research, Bergen, Norway</a>, where he has been advancing marine science and sustainable ocean management since 1999. Born in Sweden to Norwegian and Swedish parents who worked extensively in developing countries, Erik grew up and was educated in Bergen, Norway.
+Dr. Erik Olsen leads the <a href="https://www.hi.no/en/hi/forskning/research-groups-1/marine-research-in-developing-countries">Sustainable Development Research Group</a> at the <a href="http://www.imr.no/">Institute of Marine Research</a> in Bergen, Norway, where he has worked since 1999. Born in Sweden to Norwegian and Swedish parents who spent much of their careers in developing countries, he grew up and was educated in Bergen.
 
-## Academic Foundation
+## Academic background
 
-Erik's academic journey at the University of Bergen includes a BSc in biology (1995), MSc in fisheries biology (1997), and PhD in fisheries biology (2002), with his doctoral research focusing on innovative age determination methods for minke whales.
+Erik holds a BSc in biology (1995), MSc in fisheries biology (1997), and PhD in fisheries biology (2002) from the University of Bergen. His doctoral research developed new methods for age determination in minke whales.
 
-## Research Leadership & Global Impact
+## Research and management experience
 
-Since completing his PhD, Erik has become a internationally recognized leader in ecosystem-based marine management. He pioneered the development and implementation of ecosystem surveys in the Barents Sea through groundbreaking collaboration with Russian scientists from <a href="http://www.pinro.ru/">PINRO</a>, and has successfully transferred these innovative approaches to developing nations including Mozambique, Sudan, and Kenya,  through comprehensive surveys and capacity-building programs.
+After completing his PhD, Erik worked on ecosystem-based marine management in the Barents Sea, developing joint ecosystem surveys together with Russian scientists from <a href="http://www.pinro.ru/">PINRO</a>. He has since applied similar approaches in Mozambique, Sudan, and Kenya through field surveys and capacity-building.
 
-### International Ocean Governance Pioneer
+He contributed to developing Norway's <a href="http://www.regjeringen.no/en/dep/kld/Selected-topics/department-for-marine-management-and-pol/havforvaltning/integrated-management-of-the-barents-sea.html?id=87148">Integrated Management plans</a> for the Barents Sea, Norwegian Sea, and North Sea — a body of work that has attracted considerable international interest and led to invitations to present at scientific and governmental meetings, including the United Nations.
 
-Erik played a pivotal role in developing Norway's world-renowned <a href="http://www.regjeringen.no/en/dep/kld/Selected-topics/department-for-marine-management-and-pol/havforvaltning/integrated-management-of-the-barents-sea.html?id=87148">Integrated Management plans</a>, beginning with the Barents Sea, followed by the Norwegian Sea and North Sea. This groundbreaking work in ecosystem-based marine spatial planning has garnered worldwide attention, leading to numerous invitations to present Norway's innovative planning approach at high-level scientific and governmental meetings, including the United Nations.
+From 2009-2013, Erik served as elected chair of the <a href="http://www.ices.dk/">ICES</a> Science Committee Steering Group on Human Interactions on the Ecosystem, and co-chaired the ICES Working Group on Integrated Assessment of the North Sea (WGINOSE) from 2017-2021. He has chaired international workshops on Marine Spatial Planning and reviews and advises on ocean governance questions.
 
-### Scientific Leadership & Global Collaboration
+As visiting scientist at the <a href="http://nefsc.noaa.gov/">NOAA Northeast Fisheries Science Center</a> in Woods Hole, Massachusetts (2013-2015), he worked on ecosystem-based management and marine spatial planning, including applications of the <a href="http://www.csiro.au/organisation-structure/divisions/marine--atmospheric-research/atlantis-ecosystem-model">Atlantis</a> ecosystem model.
 
-From 2009-2013, Erik served as elected chair of the <a href="http://www.ices.dk/">ICES</a> Science Committee Steering Group on Human Interactions on the Ecosystem, and later co-chaired the ICES Working Group on Integrated Assessment of the North Sea (WGINOSE) from 2017-2021. He has chaired multiple international workshops on Marine Spatial Planning and serves as a trusted reviewer and advisor on ocean governance issues globally.
+From 2015-2020, as Head of the IMR Demersal Fish Research Group, he led the initiative on <a href="https://www.hi.no/hi/nettrapporter/rapport-fra-havforskningen-en-2021-16">Reduced Uncertainty in Stock Assessment</a>.
 
-## International Experience & Innovation
+## Current work
 
-During his tenure as visiting scientist at the <a href="http://nefsc.noaa.gov/">NOAA Northeast Fisheries Science Center</a> in Woods Hole, Massachusetts (2013-2015), Erik advanced the scientific foundation, tools (including the <a href="http://www.csiro.au/organisation-structure/divisions/marine--atmospheric-research/atlantis-ecosystem-model">Atlantis</a> ecosystem model), and methodologies for ecosystem-based management and marine spatial planning.
+Since 2020, Erik has led the Sustainable Development Research Group, with a staff of 20. Current projects include:
 
-From 2015-2020, as Head of the IMR Demersal Fish Research Group, Erik led the strategic initiative on <a href="https://www.hi.no/hi/nettrapporter/rapport-fra-havforskningen-en-2021-16">Reduced Uncertainty in Stock Assessment</a>, significantly improving fisheries science methodologies.
+- **Principal Investigator** of the UN Ocean Decade project **"ClimeFOOD"** (2023-2030), on climate impacts on marine food systems
+- **Contributor** to the <a href="https://www.fao.org/in-action/eaf-nansen/en/">EAF Nansen Programme</a>, supporting ecosystem approaches to fisheries in developing countries
+- **Lead** for a Norway-India marine spatial planning collaboration
+- **Partner** with <a href="https://www.norad.no/en/front/">Norad</a> on bilateral projects across the Global South
 
-## Current Global Leadership Role
+## Publications and recognition
 
-Since 2020, Erik has led the Sustainable Development Research Group, where he manages 20 international staff and oversees groundbreaking initiatives including:
-
-- **Principal Investigator** of the UN Ocean Decade Project **"ClimeFOOD"** (2023-2030), addressing climate impacts on marine food systems
-- **Contributor** to the <a href="https://www.fao.org/in-action/eaf-nansen/en/">EAF Nansen Programme</a>, advancing ecosystem approaches to fisheries in developing countries
-- **Lead** for Norway-India marine spatial planning collaboration, fostering South-South knowledge exchange
-- **Strategic Partnership Developer** with <a href="https://www.norad.no/en/front/">the Norwegian Agency for Development Cooperation (Norad)</a> for innovative bilateral projects across the Global South
-
-## Recognition & Impact
-
-With 46+ peer-reviewed publications (h-index: 31) spanning marine mammal biology to ecosystem modeling and ocean governance, Erik's research has contributed to shaping international marine policy. He served on the Norwegian National Committee for the UN Ocean Decade (2021-2025) and was a co-chair for the UN Ocean Decade Vision 2030 Working Group on "Sustainably Feed the Global Population" (2023-2024).
-
-Erik's multidisciplinary expertise and commitment to global sustainable development continue to drive transformative change in how we understand and manage our ocean resources for present and future generations.
+Erik has 46+ peer-reviewed publications (h-index: 31) covering marine mammal biology, ecosystem modeling, and ocean governance. He served on the Norwegian National Committee for the UN Ocean Decade (2021-2025) and co-chaired the UN Ocean Decade Vision 2030 Working Group on "Sustainably Feed the Global Population" (2023-2024).
 
  
 
