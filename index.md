@@ -39,7 +39,7 @@ He presented the Barents Sea plan at the UN Informal Consultative Process on Oce
 
 ### Capacity development and partnerships
 
-Erik has led bilateral development projects in Sudan, Kenya, Mozambique and India, and helped develop a new project with Jordan. As Norwegian lead of two UNIDO projects in Sudan (2012-2013 and 2015-2018) he worked with Sudanese scientists on surveys of fish along the Red Sea coast. Training and institutional development are part of all these projects, and solutions are developed together with local institutions.
+Erik has led bilateral development projects in Sudan, Kenya, Mozambique and India, and helped develop a new project with Jordan. As Norwegian lead of two UNIDO projects in Sudan (2012-2013 and 2015-2018), he worked with Sudanese scientists on surveys of fish along the Red Sea coast. Training and institutional development are part of all these projects, and solutions are developed together with local institutions.
 
 ### Data, modelling and AI
 
