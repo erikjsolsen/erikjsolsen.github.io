@@ -35,11 +35,15 @@ Erik has led research programmes and groups at IMR since 2007, with responsibili
 
 His advisory work ranges from fish quota advice for the North Sea and Barents Sea to ocean planning for the whole Norwegian economic zone. He was a key IMR contributor to Norway's integrated management plans for the Barents Sea (2006), the Norwegian Sea (2009) and the North Sea (2013), and has provided scientific advice in multinational quota negotiations. From 2004 to 2007 he led the joint Norwegian-Russian autumn ecosystem survey in the Barents Sea, part of the scientific basis for the plans.
 
-He presented the Barents Sea plan at the UN Informal Consultative Process on Oceans and the Law of the Sea in 2006. At the UN Ocean Conferences he organised a side event in 2017 and led a high-level event co-hosted by Norway and India in 2025. He also contributed to the 2009 UNESCO-IOC guide to marine spatial planning.
+He presented the Barents Sea plan at the UN Informal Consultative Process on Oceans and the Law of the Sea in 2006. At the UN Ocean Conferences he co-organised and spoke at a side event in 2017. In 2025 he led a high-level side event co-hosted by the governments of Norway and India, opened by Crown Prince Haakon and ministers from both countries. He also contributed to the 2009 UNESCO-IOC guide to marine spatial planning.
 
 ### Capacity development and partnerships
 
 Erik has led bilateral development projects in Sudan, Kenya, Mozambique and India, and helped develop a new project with Jordan. As Norwegian lead of two UNIDO projects in Sudan (2012-2013 and 2015-2018) he worked with Sudanese scientists on surveys of fish along the Red Sea coast. Training and institutional development are part of all these projects, and solutions are developed together with local institutions.
+
+### Data, modelling and AI
+
+Erik has worked with fisheries data throughout his career, from survey data and stock assessments to ecosystem models. He programs in R with reproducible workflows on Git and GitHub, and uses AI tools for analysis and coding. Recent examples are a dashboard for fuzzy cognitive mapping models and spatio-temporal models built with sdmTMB. He supports AI-assisted development of EAF-Nansen tools for data quality control and analysis, and is a member of IMR's AI forum.
 
 ### International scientific leadership
 
@@ -90,9 +94,9 @@ Erik has published 47 peer-reviewed articles (h-index 33, Google Scholar), 17 of
 - <a href="https://doi.org/10.1111/faf.12635">Highly mixed impacts of near-future climate change on stock productivity proxies in the North East Atlantic</a>. Fish and Fisheries, 2021
 - <a href="https://doi.org/10.3389/fmars.2019.00669">Ecological effects and ecosystem shifts caused by mass mortality events on early life stages of fish</a>. Frontiers in Marine Science, 2019
 
-#### Op-eds
+#### Op-eds and popular science
 
-Erik also writes for the Norwegian press on ocean science and development cooperation. A recent example is <a href="https://www.hi.no/hi/nyheter/2026/august/hva-skal-bort-havet-tydeligvis">Hva skal bort? Havet, tydeligvis</a> (in Norwegian), on the place of the ocean in Norwegian aid, in Panorama nyheter, July 2026.
+Erik has written more than 25 op-eds and popular science articles. Two recent ones, written with Ann-Lisbeth Agnalt, are on the place of the ocean in Norwegian development aid: <a href="https://www.hi.no/hi/nyheter/2026/august/hva-skal-bort-havet-tydeligvis">Hva skal bort? Havet, tydeligvis</a> (Panorama nyheter, July 2026) and Havnasjonen glemmer havet i bistanden (Dagens Næringsliv, August 2026). Both are in Norwegian.
 
 * * *
 
